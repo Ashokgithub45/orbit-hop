@@ -4,17 +4,17 @@ A one-thumb browser game. Hop between two rings of light thrown by a turning nig
 
 ## Play
 
-Open `orbit-hop.html` in any modern browser. It is one file with no dependencies and works offline.
+Play it at https://ashokgithub45.github.io/orbit-hop/ or open `index.html` in any modern browser. It is one file with no dependencies and works offline.
 
 - Tap, click, Space or the up/down arrow keys: hop between the rings
 - M: sound on or off
 
 ## Files
 
-- `orbit-hop.html`: the whole game (canvas 2D, generated sound, embedded fonts)
+- `index.html`: the whole game (canvas 2D, generated sound, embedded fonts)
 - `DESIGN.md`: the design system (colours, type, motion rules)
 - `PRODUCT.md`: who it's for and what must stay
 
 ## Credits
 
-Fonts: Stardos Stencil and Figtree, both under the SIL Open Font License, embedded in the HTML.
+Fonts: Stardos Stencil and Figtree, both under the SIL Open Font License, embedded in the HTML. Licence text in `OFL.txt`.

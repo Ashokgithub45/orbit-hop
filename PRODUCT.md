@@ -19,7 +19,7 @@ Every run is its own numbered dream: a seeded generative "silk" sky that is diff
 Played in a mobile browser in short sessions, often portrait, sometimes with sound off. Runs typically last 25 to 50 seconds; restarting should be immediate.
 
 ## Capabilities and Constraints
-- Single HTML file (`orbit-hop.html`), canvas 2D, no external assets or network (fonts must be system fonts).
+- Single HTML file (`index.html`), canvas 2D, no external assets or network (fonts are embedded in the file).
 - Input: tap/click, Space, arrow keys; M mutes.
 - Game feel layer: trauma shake, 0.12 s hit-stop on crash, eased hop with squash and stretch.
 - Difficulty ramps with time survived and stars caught.
