@@ -20,22 +20,22 @@ typography:
     fontWeight: 400
     lineHeight: 1
   score:
-    fontFamily: "Figtree, system-ui, sans-serif"
+    fontFamily: "system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
     fontSize: "28px"
     fontWeight: 600
     lineHeight: 1
   score-best:
-    fontFamily: "Figtree, system-ui, sans-serif"
+    fontFamily: "system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
     fontSize: "18px"
     fontWeight: 500
     lineHeight: 1
   body:
-    fontFamily: "Figtree, system-ui, sans-serif"
+    fontFamily: "system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
     fontSize: "16px"
     fontWeight: 500
     lineHeight: 1.3
   label:
-    fontFamily: "Figtree, system-ui, sans-serif"
+    fontFamily: "system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
     fontSize: "15px"
     fontWeight: 500
     lineHeight: 1.4
@@ -98,7 +98,7 @@ A night-light palette: one warm dark ground, one beam, two gels, one shadow.
 
 ## Typography
 **Display Font:** Stardos Stencil 400, Georgia fallback. Stencil letterforms read as light passed through a cut sheet.
-**Body Font:** Figtree (variable), system-ui fallback. Plain and warm, so the display face carries the character.
+**Body Font:** the device's system font (system-ui). Plain and familiar, so the display face carries the character.
 
 ### Hierarchy
 - **Display** (400, min(66px, 15vw), line-height 1): the title "Orbit Hop", projected with a 1px amber left fringe and rose right fringe at 40%.
@@ -138,7 +138,7 @@ Circles and stars. The rings are full arcs, the player is a disc, stars are five
 - **Do** draw all reward in Amber Gel (#f2a541) and all danger as Shadow (#0b0709).
 - **Do** keep the player the brightest light on screen; dim the rings (26% active, 12% idle) before brightening anything else.
 - **Do** show impact by dimming the lamp, never with a white flash.
-- **Do** use Stardos Stencil for display and Figtree for everything else.
+- **Do** use Stardos Stencil for display and the system font for everything else.
 ### Don't:
 - **Don't** add a third gel colour or any cyan, violet or neon.
 - **Don't** put wide glow halos on lights; keep edges within 1–2px.

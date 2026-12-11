@@ -17,4 +17,4 @@ Play it at https://ashokgithub45.github.io/orbit-hop/ or open `index.html` in an
 
 ## Credits
 
-Fonts: Stardos Stencil and Figtree, both under the SIL Open Font License, embedded in the HTML. Licence text in `OFL.txt`.
+Fonts: Stardos Stencil (SIL Open Font License) is embedded in the HTML for headings; body text uses the device's system font. Licence text in `OFL.txt`.
