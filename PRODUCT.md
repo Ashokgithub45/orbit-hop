@@ -10,7 +10,7 @@ web
 Casual players on a phone, playing in short breaks (a minute or two at a time), tapping with one thumb. Desktop keyboard play is supported but secondary.
 
 ## Product Purpose
-Orbit Hop is a one-button arcade game: a dot circles a sun on one of two orbits, and the player taps to hop between them to catch stars and avoid rocks. Success is a run that reads instantly on a small screen, feels good to play, and makes the player want one more go.
+Lamplight Hop is a one-button arcade game: a dot circles a sun on one of two orbits, and the player taps to hop between them to catch stars and avoid rocks. Success is a run that reads instantly on a small screen, feels good to play, and makes the player want one more go.
 
 ## Positioning
 Every run is its own numbered dream: a seeded generative "silk" sky that is different each run and reacts to play (stars stitch gold threads, a crash scatters them).
@@ -27,7 +27,7 @@ Played in a mobile browser in short sessions, often portrait, sometimes with sou
 
 ## Brand Commitments
 Must keep (confirmed by the user):
-- The name **Orbit Hop**.
+- The name **Lamplight Hop**.
 - The **dream theme**: numbered runs ("Dream no. 4821") and the loss line "The dream shattered".
 - The **generative silk sky** that reacts to stars and crashes.
 - The **generated sound design** (ambient pad, chimes, hop and crash sounds).

@@ -1,5 +1,5 @@
 ---
-name: Orbit Hop
+name: Lamplight Hop
 description: A one-thumb orbit game played inside the light a turning night-light throws on a bedroom wall.
 colors:
   wall: "#140e11"
@@ -58,12 +58,12 @@ components:
     size: "44px"
 ---
 
-# Design System: Orbit Hop
+# Design System: Lamplight Hop
 
 ## Overview
 **Creative North Star: "The Star Projector"**
 
-Orbit Hop is light thrown by a turning night-light onto a dark bedroom wall, and the game is played inside the projection. Everything on screen is either gel light or the absence of it. The rings are projected bands, the stars are star-shaped cut-outs of amber light, the player is the brightest pinhole, and danger is a hard cast shadow. The generative "dream silk" survives as light leaking through the lamp's pierced drum, and the wall keeps a fading afterimage of your path.
+Lamplight Hop is light thrown by a turning night-light onto a dark bedroom wall, and the game is played inside the projection. Everything on screen is either gel light or the absence of it. The rings are projected bands, the stars are star-shaped cut-outs of amber light, the player is the brightest pinhole, and danger is a hard cast shadow. The generative "dream silk" survives as light leaking through the lamp's pierced drum, and the wall keeps a fading afterimage of your path.
 
 This replaces a purple nebula with neon glow, which the user rejected as busy, generic space, childish, and cold. The world refuses neon on black, glow halos, gradient text and more than two gel colours.
 
@@ -101,7 +101,7 @@ A night-light palette: one warm dark ground, one beam, two gels, one shadow.
 **Body Font:** Figtree (variable), system-ui fallback. Plain and warm, so the display face carries the character.
 
 ### Hierarchy
-- **Display** (400, min(66px, 15vw), line-height 1): the title "Orbit Hop", projected with a 1px amber left fringe and rose right fringe at 40%.
+- **Display** (400, min(66px, 15vw), line-height 1): the title "Lamplight Hop", projected with a 1px amber left fringe and rose right fringe at 40%.
 - **Display, loss** (400, min(44px, 9.5vw)): "The dream shattered".
 - **Score** (600, 28px, tabular figures): the live star count in amber.
 - **Best score** (500, 18px, tabular figures): cream at 78%.
